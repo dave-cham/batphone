@@ -404,6 +404,7 @@ script:
           else if(key =="TALK") { x=3; y=4; }
           else if(key =="END") { x=4; y=7; }
           else if(key =="1") { x=0; y=0; }
+          else if(key =="2") { x=0; y=1; }
           else if(key =="3") { x=0; y=2; }
           else if(key =="4") { x=3; y=0; }
           else if(key =="5") { x=3; y=1; }
